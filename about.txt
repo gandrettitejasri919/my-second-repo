@@ -1,0 +1,3 @@
+My name Is G.Tejasri
+Course:BCA
+DevOps is a software development approach that emphasizes collaboration and communication between development and operations teams to streamline the software development lifecycle and accelerate delivery through automation and continuous improvement
